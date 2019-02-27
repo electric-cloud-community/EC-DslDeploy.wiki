@@ -36,7 +36,9 @@ Supported File structure
         - catalogItems
           - ITEM1
             - catalogItem.groovy
+
 `catalogItem "ITEM1", catalogName: catalogName, {}`
+
     - reports
       - REP1
         - report.groovy
