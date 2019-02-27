@@ -33,6 +33,9 @@ Supported File structure
     - catalogs
       - CAT1
         - catalog.groovy
+        - catalogItems
+          - ITEM1
+            - catalogItem.groovy
     - reports
       - REP1
         - report.groovy
