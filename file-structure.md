@@ -31,12 +31,11 @@ Supported File structure
       - REL1
         - release.groovy
     - catalogs
-      - CAT1
+      - CAT1 
         - catalog.groovy
         - catalogItems
-          - ITEM1
-            - catalogItem.groovy
-`catalogItem "ITEM1", catalogName: catalogName, {}`
+          - ITEM1 (the catalogName is inherited in the  catalogItems files)
+            - catalogItem.groovy 
     - reports
       - REP1
         - report.groovy
