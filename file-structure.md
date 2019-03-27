@@ -2,9 +2,15 @@ Supported File structure
 
 1. Files with .groovy or .dsl  extensions are supported equally.
 2. Named sub-directories under an object are evaluated in alphabetical order
-3. the order below for the objects applies
+3. a "properties" directory indicates a file structure to represent a property sheet where a property is named after the file or directory (extension is ignored), and the value is the content.
+3. form.xml indicates an XML file to represent the parameters following the format defined at Custom Parameter Layouts[http://docs.electric-cloud.com/eflow_doc/9_0/User/HTML/FlowUserGuide_9_0.htm#help-tutorial_custparamlayout.htm?Highlight=ec_parameterForm]
+4. the order below for the objects applies
 
 - *.groovy: any groovy file at the top will be evaluated
+- resources
+  - RES1
+    - resource.groovy
+    - properties/
 - projects (or Projects)
   - PROJ1 
   - PROJ2
@@ -12,6 +18,8 @@ Supported File structure
     - procedures
       - PROC1
         - procedure.groovy (read commands from steps typically)
+        - form.xml
+    - properties/
     - environments
       - ENV1
         - environment.groovy
@@ -27,6 +35,8 @@ Supported File structure
     - pipelines
       - PIPE1
         - pipeline.groovy
+        - form.xml
+        - properties/
     - releases
       - REL1
         - release.groovy
