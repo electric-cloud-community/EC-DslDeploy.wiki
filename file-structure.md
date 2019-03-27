@@ -42,6 +42,9 @@ Supported File structure
     - dashboards
       - DASH1
         - dashboard.groovy
+        - widgets
+          - WID1
+            - widget.groovy
 
    
  
