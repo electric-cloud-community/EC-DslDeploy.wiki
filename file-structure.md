@@ -55,6 +55,9 @@ Supported File structure
         - widgets
           - WID1
             - widget.groovy
+- post (always proceed last, for example for runProcedure)
+  - file1.groovy
+  - file2.groovy
 
    
  
