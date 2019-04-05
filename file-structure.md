@@ -36,6 +36,9 @@ Supported File structure
         - stages
           - ST1
             - stage.groovy
+            - tasks
+              - TASK1
+                - task.groovy
     - releases
       - REL1
         - release.groovy
