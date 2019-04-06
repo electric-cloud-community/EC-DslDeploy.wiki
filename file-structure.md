@@ -21,6 +21,12 @@ Supported File structure
     - environments
       - ENV1
         - environment.groovy
+        - clusters
+          - CL1
+            - cluster.groovy
+        - environmentTiers
+          - ET1
+            - environmentTier.groovy
     - components (componentTemplates)
       - COMP1
         - component.groovy
@@ -54,6 +60,9 @@ Supported File structure
     - dashboards
       - DASH1
         - dashboard.groovy
+        - reportingFilters
+          - RF1
+            - reportingFilter.groovy
         - widgets
           - WID1
             - widget.groovy
