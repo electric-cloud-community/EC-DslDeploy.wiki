@@ -6,6 +6,12 @@ Supported File structure
 4. the order below applies for the objects:
 
 - *.groovy: any groovy file at the top will be evaluated
+- tags
+  - T1
+    - tag.groovy
+- users
+  - U1
+    - user.groovy
 - resources
   - RES1
     - resource.groovy
@@ -30,12 +36,39 @@ Supported File structure
     - components (componentTemplates)
       - COMP1
         - component.groovy
+        - processes
+          - P1
+            - process.groovy
+            - processSteps
+              - PS1
+                - processStep.groovy
     - applications
       - APP1
         - application.groovy
+        - applicationsTiers
+          - AT1
+            - applicationTier.groovy
+            - components
+              - C1
+                - component.groovy
+                - processes
+                  - P1
+                    - process.groovy
+                    - processSteps
+                      - PS1
+                        - processStep.groovy
     - services
       - SERV1
         - service.groovy
+        - containers
+          - C1
+            - contrainer.groovy
+        - processes
+          - P1
+            - process.groovy
+            - processSteps
+              - PS1
+                - processStep.groovy
     - pipelines
       - PIPE1
         - pipeline.groovy
