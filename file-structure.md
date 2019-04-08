@@ -62,7 +62,7 @@ Supported File structure
         - service.groovy
         - containers
           - C1
-            - contrainer.groovy
+            - container.groovy
         - processes
           - P1
             - process.groovy
