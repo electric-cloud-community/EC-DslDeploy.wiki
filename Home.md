@@ -5,7 +5,7 @@
 EC-DslDeploy is a plugin that allow you to deploy a full structure of DSL code on a ElectricFlow server.
 It support the 2 types of syntax:
 
-1. ":" with comma at end of each line
+* ":" with comma at end of each line
 
 ```
 project "P1", 
@@ -16,7 +16,7 @@ project "P1",
 }
 ```
 
-1. "=" syntax with no comma
+* "=" syntax with no comma
 
 ```
 project "P1", {
