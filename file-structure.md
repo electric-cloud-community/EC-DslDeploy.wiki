@@ -1,7 +1,7 @@
 Supported File structure
 
 1. Files with .groovy or .dsl  extensions are supported equally.
-2. Named sub-directories under an object are evaluated in alphabetical order
+2. Named sub-directories under an object (like under projects) are evaluated in alphabetical order
 3. A "properties/" directory can be added under any object (shown below only for resources and projects); and contain a file structure to represent a property sheet where a property is named after the file or directory (extension is ignored), and the value is the content.
 4. the order below applies for the objects:
 
@@ -16,6 +16,9 @@ Supported File structure
   - RES1
     - resource.groovy
     - properties/
+- resourcePools
+  - RP1
+    - resourcePool.groovy
 - projects (or Projects)
   - PROJ1 
   - PROJ2
