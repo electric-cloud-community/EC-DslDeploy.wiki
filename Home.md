@@ -24,8 +24,11 @@ project "P1", {
   attribute1 "value1"
 ....
 }
-
 ```
+
+## Deployment
+You can deploy your code either from an ElectricFlow Artifact (best practice if you have an ElectricFlow code CD pipeline) or from a simple directory (for example for the CI process).
+
 ## Structure
 The main structure is an "objects" directory then a nested directory for each element of this type that can contain an optional "properties" directory as well as an object.grooy (or .dsl). It can also repeat this set with sub-objects. Something like:
 ```
