@@ -3,6 +3,7 @@ Supported File structure
 1. Files with .groovy or .dsl  extensions are supported equally.
 2. Named sub-directories under an object (like under projects) are evaluated in alphabetical order
 3. A "properties/" directory can be added under any object (shown below only for resources and projects); and contain a file structure to represent a property sheet where a property is named after the file or directory (extension is ignored), and the value is the content.
+3. A "acls/" directory can be added under any object; and contains any .groovy or .dsl to define your ACL setup.
 4. the order below applies for the objects:
 
 - *.groovy: any groovy file at the top will be evaluated
@@ -16,6 +17,8 @@ Supported File structure
   - RES1
     - resource.groovy
     - properties/
+    - acls/
+      - acl.groovy
 - resourcePools
   - RP1
     - resourcePool.groovy
@@ -24,6 +27,8 @@ Supported File structure
   - PROJ2
     - project.groovy
     - properties/
+    - acls/
+      - acl.groovy
     - procedures
       - PROC1
         - procedure.groovy (read commands from steps typically)
