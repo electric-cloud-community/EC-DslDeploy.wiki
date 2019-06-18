@@ -53,7 +53,7 @@ Supported File structure
     - applications
       - APP1
         - application.groovy
-        - applicationsTiers
+        - applicationTiers
           - AT1
             - applicationTier.groovy
             - components
